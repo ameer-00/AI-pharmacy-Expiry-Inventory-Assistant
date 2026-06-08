@@ -1,0 +1,36 @@
+# ─── Python ───────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+
+# ─── Virtual Environment ──────────────────────
+.venv/
+venv/
+env/
+
+# ─── Jupyter Notebooks ────────────────────────
+.ipynb_checkpoints/
+
+
+# ─── ML Models (saved artifacts) ─────────────
+# نرفع الكود فقط، مش الموديلات الثقيلة
+models/*.pkl
+models/*.joblib
+models/*.h5
+models/*.pt
+
+# ─── Data ─────────────────────────────────────
+# البيانات الخام لا تُرفع (حساسة أو ثقيلة)
+data/
+
+# ─── OS Files ─────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ─── IDE ──────────────────────────────────────
+.vscode/
+.idea/
+
+# ─── Logs & Reports ───────────────────────────
+logs/
+*.log
